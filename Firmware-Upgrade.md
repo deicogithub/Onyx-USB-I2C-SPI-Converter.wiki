@@ -16,6 +16,6 @@ If firmware upgrade is successful, the message “Firmware upgrade completed suc
 
 ![image](https://github.com/deicogithub/Onyx-USB-I2C-SPI-Converter/assets/119318958/d51d3ca0-47a5-423e-b3e8-f15d9f254fbf)
 
-**Note:** When updating the firmware, Onyx should never be unplugged. Onyx can malfunction as a result of this. The user should contact DEICO’s support in case of any malfunction.
+**Note:** While updating the firmware, Onyx should never be unplugged. Onyx can malfunction as a result of this. The user should contact DEICO’s support in case of any malfunction.
 
 **Note:** If firmware upgrade fails due to any reason, the user should wait for a failure message “Failed uploading: uploading error” or a similar one. Then, user should unplug the device and start over to upgrade firmware.
