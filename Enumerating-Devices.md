@@ -1,5 +1,3 @@
-# Get Device List
-
 ```csharp
 using onyx_dotnet_api;
 
